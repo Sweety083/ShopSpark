@@ -111,17 +111,4 @@ npm test
 npm run lint
 ```
 
-## 📝 License
 
-MIT
-
-## 👤 Author
-
-George Alex - GeorgeAlex2004
-
-## 🙏 Acknowledgments
-
-- React team
-- AWS
-- Jenkins community
-- Prometheus & Grafana teams
